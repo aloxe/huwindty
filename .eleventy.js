@@ -303,7 +303,7 @@ const postcssFilter = (cssCode, done) => {
   postCss([
     tailwind(), // process tailwind with postcss
     autoprefixer,
-    cssnano({ preset: "default" }), // minify css
+    // minify css done by default
   ])
     .process(cssCode, {
       from: "./src/_layouts/css/tailwind.css",
